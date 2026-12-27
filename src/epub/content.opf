@@ -63,10 +63,11 @@
 		<link href="https://en.wikipedia.org/wiki/Edgar_Rice_Burroughs" refines="#author" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n80039681.html" refines="#author" rel="schema:sameAs"/>
 		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
-		<dc:contributor id="artist">Henry Ossawa Tanner</dc:contributor>
-		<meta property="file-as" refines="#artist">Tanner, Henry Ossawa</meta>
-		<link href="https://en.wikipedia.org/wiki/Henry_Ossawa_Tanner" refines="#artist" rel="schema:sameAs"/>
-		<link href="https://id.loc.gov/authorities/names/n50008686.html" refines="#artist" rel="schema:sameAs"/>
+		<dc:contributor id="artist">N. C. Wyeth</dc:contributor>
+		<meta property="file-as" refines="#artist">Wyeth, N. C.</meta>
+		<meta property="schema:alternateName" refines="#artist">Newell Convers Wyeth</meta>
+		<link href="https://en.wikipedia.org/wiki/N._C._Wyeth" refines="#artist" rel="schema:sameAs"/>
+		<link href="https://id.loc.gov/authorities/names/n79054878.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
 		<dc:contributor id="transcriber-1">Judith Boss</dc:contributor>
 		<meta property="file-as" refines="#transcriber-1">Boss, Judith</meta>
